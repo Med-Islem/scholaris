@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+build/
+dist/
+*.spec
+.venv/
